@@ -1,0 +1,56 @@
+{
+  "name": "huvi-race",
+  "version": "0.41.0",
+  "private": true,
+  "description": "Offline MoTeC LD channel and data viewer",
+  "author": "LD Telemetry Viewer contributors",
+  "license": "GPL-3.0-or-later",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --dev",
+    "test": "node --test tests/*.test.cjs",
+    "format": "prettier --write src electron tests scripts package.json",
+    "dist": "electron-builder --win nsis --x64",
+    "build:browser": "node scripts/build-browser.cjs"
+  },
+  "devDependencies": {
+    "electron": "45.1.0",
+    "electron-builder": "26.18.0",
+    "prettier": "3.9.10"
+  },
+  "build": {
+    "electronDist": "node_modules/electron/dist",
+    "appId": "kr.huvi.race",
+    "productName": "HUVI RACE",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "electron/**/*",
+      "src/**/*",
+      "package.json",
+      "LICENSE",
+      "THIRD-PARTY-NOTICES.txt"
+    ],
+    "asar": true,
+    "win": {
+      "target": "nsis",
+      "icon": "build/icon.ico",
+      "signExecutable": false
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowElevation": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "HUVI RACE",
+      "artifactName": "HUVI-RACE-Setup.${ext}",
+      "deleteAppDataOnUninstall": false,
+      "runAfterFinish": true
+    }
+  }
+}
