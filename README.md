@@ -1,10 +1,16 @@
-HUVI RACE 
+# HUVI RACE
 
-MoTeC LD 주행 데이터 분석 프로그램입니다. 시작 화면에서 LD 파일 열기 또는 데모 실행을 선택합니다. 왼쪽 위 로고를 누르면 작업을 유지한 채 시작 화면으로 돌아갑니다.
+MoTeC LD file, Windows x64
 
-2026-12-18 · 자체 개발 프로그램의 명칭을 Racing Analyzer(LD Telemetry Viewer)에서 HUVI RACE로 변경하고 체크기 애니메이션이 있는 시작 화면, 분석 메뉴, 아이콘을 수정했습니다. 설치판은 별도 앱으로 구성되어 기존 설정이 자동 이전되지 않습니다.
+A desktop workspace for racing telemetry, lap and sector analysis, GPS/RTK tracks, synchronized video, tire temperatures, and vehicle setup.
 
-Features
+## Download
+
+[Download the latest Windows installer](https://github.com/Hancoding1/HUVI-RACE/releases/latest)
+
+Open **Assets**, download `HUVI-RACE-Setup.exe`, and run the installer. Launch **HUVI RACE** after installation. MATLAB, MoTeC i2, Python, and Node.js are not required to run the application.
+
+## Features
 
 - Lap and sector selection with time and course-distance comparisons
 - Multi-channel overlays, XY plots, and G-G diagrams
@@ -13,7 +19,7 @@ Features
 - Session conditions and vehicle setup records
 - Detachable windows and reusable workspaces
 
-Getting started
+## Getting started
 
 1. Add your LD files.
 2. Expand a session and select the laps to review.
@@ -24,10 +30,14 @@ Getting started
 
 Video and RTK views require matching files and valid synchronization information. Video mappings may need to be relinked on another computer.
 
-Updating
+## Updating
 
 Close the application before installing an update. Keep your LD files and their `.analysis.json` files. Use the same Windows account to retain local settings. Changed file paths or drive letters may require relinking. Back up important analysis records before updating.
 
-Development
+<img width="1918" height="1030" alt="스크린샷 2026-12-11 182916" src="https://github.com/user-attachments/assets/a9c72330-4c26-4fc3-83bc-35d0504eab7e" />
+<img width="1918" height="1030" alt="스크린샷 2026-12-11 182927" src="https://github.com/user-attachments/assets/2853a6ea-c7ff-4d87-8200-686f15f499e5" />
+<img width="1918" height="1033" alt="스크린샷 2026-12-11 182937" src="https://github.com/user-attachments/assets/fa54aa31-f06f-4c4a-a746-14352b574169" />
+
+## Development
 
 See [DEVELOPMENT.md](DEVELOPMENT.md) for the source layout and build instructions.
