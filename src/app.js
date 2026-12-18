@@ -4055,8 +4055,6 @@ installFolderSyncUI({
   },
 });
 
-// HUVI RACE · 2026-12-18. A fixed hoist and free trailing edge.
-// Integrate the fabric angle across the cloth to shorten deep folds in projection.
 function installFinishFlag() {
   const cv = document.getElementById("huFlag"), home = document.getElementById("huWelcome");
   if (!cv || !home) return;

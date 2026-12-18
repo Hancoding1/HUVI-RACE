@@ -2684,7 +2684,6 @@ select option:disabled {
   width: 100%;
 }
 
-/* HUVI RACE — 2026-12-18 */
 :root{--bg:#0b0e13;--panel:#171c24;--line:#303844;--muted:#aab6c4;--accent:#ff7048;--bar:56px}
 body {font-family:"Segoe UI","Malgun Gothic",sans-serif;font-variant-numeric:tabular-nums}
 header{background:#101319;gap:clamp(10px,2vw,34px);height:var(--bar);padding:0 16px;justify-content:flex-start;flex-direction:row;align-items:center}
